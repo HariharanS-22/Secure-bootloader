@@ -1,1 +1,3 @@
-../Src/bootloader.c:15:6:JumpToApplication	1
+../Src/bootloader.c:16:10:crc32_Calculate	4
+../Src/bootloader.c:34:9:getAppSlot	8
+../Src/bootloader.c:55:6:JumpToApplication	3

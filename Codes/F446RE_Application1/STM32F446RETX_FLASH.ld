@@ -45,7 +45,8 @@ _Min_Stack_Size = 0x400; /* required amount of stack */
 MEMORY
 {
   RAM    (xrw)    : ORIGIN = 0x20000000,   LENGTH = 128K
-  FLASH    (rx)    : ORIGIN = 0x8010000,   LENGTH = 192K
+  APP_HEADER (rx)  : ORIGIN = 0x8010000,   LENGTH = 256
+  FLASH    (rx)    : ORIGIN = 0x8010100,   LENGTH = 196352
 }
 
 /* Sections */
@@ -185,4 +186,9 @@ SECTIONS
   }
 
   .ARM.attributes 0 : { *(.ARM.attributes) }
+  	
+  	.header :
+  	{
+  		KEEP(*(.header))
+  	} > APP_HEADER
 }

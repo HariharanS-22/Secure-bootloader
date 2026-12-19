@@ -1,0 +1,12 @@
+2026-12-17 22:55:41,646 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Dec 17, 2026 10:55:41 PM com.github.weisj.jsvg.nodes.container.BaseContainerNode isAcceptableType
+2026-12-17 22:55:41,809 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Element <g> not allowed in <clippath> (or not implemented)
+2026-12-17 22:55:41,811 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-17 22:55:41,846 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Dec 17, 2026 10:55:41 PM com.github.weisj.jsvg.nodes.container.BaseContainerNode isAcceptableType
+2026-12-17 22:55:41,848 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Element <g> not allowed in <clippath> (or not implemented)
+2026-12-17 22:55:41,849 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-17 22:55:41,879 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Dec 17, 2026 10:55:41 PM com.github.weisj.jsvg.nodes.container.BaseContainerNode isAcceptableType
+2026-12-17 22:55:41,881 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Element <g> not allowed in <clippath> (or not implemented)
+2026-12-17 22:55:41,881 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 
+2026-12-17 22:55:41,901 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] Dec 17, 2026 10:55:41 PM com.github.weisj.jsvg.nodes.container.BaseContainerNode isAcceptableType
+2026-12-17 22:55:41,904 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] WARNING: Element <g> not allowed in <clippath> (or not implemented)
+2026-12-17 22:55:41,904 [ERROR] LogOutputStream:75 - [STDERR_REDIRECT] 

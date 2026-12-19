@@ -17,10 +17,18 @@
  */
 
 #include "main.h"
+#include "app_header.h"
 #include "flash_layout.h"
 #include "sysTick.h"
 #include "gpio.h"
 
+__attribute__ ((section(".header"))) const app_header_t app1_header =
+	{
+		.version = 1,
+		.size = 856,
+		.crc = 0x31AF62AC,
+		.successFlag = 1,
+	};
 
 int main(void)
 {

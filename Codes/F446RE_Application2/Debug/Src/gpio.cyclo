@@ -1,0 +1,4 @@
+../Src/gpio.c:12:6:led_init	1
+../Src/gpio.c:19:6:led_on	1
+../Src/gpio.c:23:6:led_off	1
+../Src/gpio.c:27:6:led_toggle	1
